@@ -1,4 +1,5 @@
-﻿using Ascon.Pilot.SDK;
+﻿using Ascon.Pilot.Bim.SDK;
+using Ascon.Pilot.SDK;
 using System.Linq;
 
 namespace PilotLookUp
@@ -53,6 +54,9 @@ namespace PilotLookUp
             ItemClick(name);
 
         public void OnMenuItemClick(string name, SignatureRequestsContext context) =>
+            ItemClick(name);
+
+        public void OnMenuItemClick(string name, IModelElementId context) =>
             ItemClick(name);
     }
 }

@@ -36,14 +36,6 @@ namespace PilotLookUp
                     new ModelContextButton(
                         ContextButtonBuilder,
                         ItemClick));
-
-            //var modelManager = serviceProvider.GetServices<IModelManager>().FirstOrDefault();
-            //var modelStorageProvider = serviceProvider.GetServices<IModelStorageProvider>().FirstOrDefault();
-
-            //if (modelManager != null && modelStorageProvider != null)
-            //{
-            //    serviceContainer.RegisterBim(modelManager, modelStorageProvider);
-            //}
         }
     }
 }

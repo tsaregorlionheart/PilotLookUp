@@ -1,4 +1,5 @@
 ﻿using PilotLookUp.Objects;
+using Ascon.Pilot.Bim.SDK.ModelStorage;
 
 namespace PilotLookUp.Interfaces
 {
@@ -7,5 +8,6 @@ namespace PilotLookUp.Interfaces
         void LookSelection(ObjectSet selected);
         void LookDB();
         void SearchPage();
+        void LookModel(IModelStorage modelStorage);
     }
 }

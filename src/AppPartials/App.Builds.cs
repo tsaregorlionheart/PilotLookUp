@@ -23,12 +23,19 @@ namespace PilotLookUp
             SelectUpdater(context);
             builder.AddItem("LookSelected", 0).WithHeader("LookSelected");
         }
+        private void ContextButtonBuilder(IMenuBuilder builder, IModelElementId context)
+        {
+            SelectUpdater(context);
+            builder.AddItem("LookSelected", 0).WithHeader("LookSelected");
+        }
 
         private void SelectUpdater(MarshalByRefObject context) =>
             _selectedService.UpdateSelected(context);
         private void SelectUpdater(SignatureRequestsContext context) =>
             _selectedService.UpdateSelected(context);
         private void SelectUpdater(ModelContext context) =>
+            _selectedService.UpdateSelected(context);
+        private void SelectUpdater(IModelElementId context) =>
             _selectedService.UpdateSelected(context);
 
         // Build
@@ -59,6 +66,9 @@ namespace PilotLookUp
         public void Build(IMenuBuilder builder, DocumentAnnotationsListContext context) =>
             ContextButtonBuilder(builder, context);
         public void Build(IMenuBuilder builder, SignatureRequestsContext context) =>
+            ContextButtonBuilder(builder, context);
+
+        public void Build(IMenuBuilder builder, IModelElementId context) =>
             ContextButtonBuilder(builder, context);
     }
 }

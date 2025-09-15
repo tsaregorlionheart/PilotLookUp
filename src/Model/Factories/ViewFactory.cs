@@ -3,6 +3,7 @@ using PilotLookUp.Enums;
 using PilotLookUp.Interfaces;
 using PilotLookUp.Objects;
 using PilotLookUp.View;
+using Ascon.Pilot.Bim.SDK.ModelStorage;
 
 namespace PilotLookUp.Model.Factories
 {
@@ -31,6 +32,12 @@ namespace PilotLookUp.Model.Factories
         public void SearchPage() 
         {
             var startInfo = new StartViewInfo { PageName = PagesName.SearchPage };
+            Show(startInfo);
+        }
+
+        public void LookModel(IModelStorage modelStorage)
+        {
+            var startInfo = new StartViewInfo { PageName = PagesName.LookUpPage, ModelStorage = modelStorage };
             Show(startInfo);
         }
 

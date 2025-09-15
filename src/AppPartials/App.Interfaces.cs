@@ -1,4 +1,5 @@
-﻿using Ascon.Pilot.SDK;
+﻿using Ascon.Pilot.Bim.SDK;
+using Ascon.Pilot.SDK;
 using Ascon.Pilot.SDK.Menu;
 using Ascon.Pilot.SDK.Toolbar;
 using System.ComponentModel.Composition;
@@ -14,6 +15,7 @@ namespace PilotLookUp
     [Export(typeof(IMenu<LinkedTasksContext2>))]
     [Export(typeof(IMenu<DocumentAnnotationsListContext>))]
     [Export(typeof(IMenu<SignatureRequestsContext>))]
+    [Export(typeof(IMenu<IModelElementId>))]
 
     [Export(typeof(IToolbar<MainViewContext>))]
     [Export(typeof(IToolbar<ObjectsViewContext>))]
@@ -32,6 +34,7 @@ namespace PilotLookUp
         IMenu<LinkedTasksContext2>,
         IMenu<DocumentAnnotationsListContext>,
         IMenu<SignatureRequestsContext>,
+        IMenu<IModelElementId>,
 
         IToolbar<MainViewContext>,
         IToolbar<ObjectsViewContext>,

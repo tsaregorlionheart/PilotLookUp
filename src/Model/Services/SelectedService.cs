@@ -70,5 +70,19 @@ namespace PilotLookUp.Model.Services
                 _convertSelection.AddRange(raw.Select(map.Wrap));
             }
         }
+
+        public void UpdateSelected(IModelElementId context)
+        {
+            var map = new PilotObjectMap(_objectsRepository);
+
+            // Для IModelElementId создаем коллекцию с одним элементом
+            var raw = new[] { context };
+
+            if (raw?.Any() == true)
+            {
+                _convertSelection = new ObjectSet(null);
+                _convertSelection.AddRange(raw.Select(map.Wrap));
+            }
+        }
     }
 }

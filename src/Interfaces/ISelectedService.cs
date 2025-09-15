@@ -12,5 +12,6 @@ namespace PilotLookUp.Interfaces
         void UpdateSelected(MarshalByRefObject context);
         void UpdateSelected(SignatureRequestsContext context);
         void UpdateSelected(ModelContext context);
+        void UpdateSelected(IModelElementId context);
     }
 } 
